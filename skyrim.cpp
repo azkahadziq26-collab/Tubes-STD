@@ -820,7 +820,7 @@ void skipKeLevel5(Pemain &P, ListKategori &Inv, adrBST katalog, adrPerk rootPerk
         }
     }
 
-    cout << "\n[MODE PRESENTASI AKTIF] Skill Alchemy & Smithing Lv.5, semua Perk terbuka, dan stok item demo telah ditambahkan!" << endl;
+    cout << "\n[MODE PRESENTASI AKTIF] Skill Alchemy dan Smithing Lv.5, semua Perk terbuka, dan stok item demo telah ditambahkan!" << endl;
 }
 
 int serang(Pemain P) {
